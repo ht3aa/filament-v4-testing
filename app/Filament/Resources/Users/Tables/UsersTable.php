@@ -46,7 +46,6 @@ class UsersTable
                 Filter::make('active')
                     ->toggle()
                     ->query(fn($query, $data) => $query->where('active', $data['isActive']))
-
                     ->label('Active')
             ])
             ->recordActions([

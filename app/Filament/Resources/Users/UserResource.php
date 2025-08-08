@@ -45,6 +45,11 @@ class UserResource extends Resource
         ];
     }
 
+    public static function getNavigationBadge(): ?string
+    {
+        return self::getEloquentQuery()->count();
+    }
+
     public static function getPages(): array
     {
         return [

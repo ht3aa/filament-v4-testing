@@ -47,7 +47,7 @@ class TicketsTable
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
-            ->filters([
+            ->pushFilters([
                 TrashedFilter::make(),
             ])
             ->recordActions([

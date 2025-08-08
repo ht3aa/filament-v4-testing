@@ -52,7 +52,7 @@ class ProjectResource extends Resource
 
     public static function getNavigationBadge(): ?string
     {
-        return once(fn() => self::getEloquentQuery()->count());
+        return self::getEloquentQuery()->count();
     }
 
     public static function getPages(): array
