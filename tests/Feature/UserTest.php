@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\Hash;
 use function Pest\Livewire\livewire;
 
 
-it('say edit action is visible', function () {
+it('say edit action is Exists', function () {
     $user = User::create([
         'name' => 'Test User',
         'email' => 'test@example.com',
@@ -18,7 +18,7 @@ it('say edit action is visible', function () {
         ->assertActionExists(TestAction::make('edit')->table($user));
 });
 
-it('say edit action is not visible', function () {
+it('say edit action is not Exists', function () {
     $user = User::create([
         'name' => 'Test User',
         'email' => 'test@example.com',
